@@ -79,6 +79,8 @@ Upper funnel tactics often get lesser credit in a conversion focused MMM model. 
 * Which media and marketing tactics contributed to the upper funnel goal.
 * Which media and marketing tactics drove indirect impact on the conversion goal. The upper funnel model weights are an input to the lower funnel model to give higher weight to the media and marketing tactics where relevant. 
 
+You configure full funnel modeling when you [build a model](#build-models).
+
 ## Build models
 
 To build a model, use the Marketing Campaign Analytics step-by-step guided model configuration flow available when you select **[!UICONTROL Open model canvas]**. See [Build models](build.md) for more details.
@@ -192,7 +194,7 @@ You can edit the name, description and the scheduling of training and scoring of
 
       1. Select a **[!UICONTROL Training frequency]** from the drop-down menu: **[!UICONTROL Monthly]**, **[!UICONTROL Quarterly]**, **[!UICONTROL Yearly]**, or **[!UICONTROL None]**. 
 
-   * If full funnel model is enabled, a disabled Enable full funnel attribution is visible. You can not modify this setting.
+   * If full funnel model is enabled, the option **[!UICONTROL Enable full funnel attribution]** is disabled. You can not turn off full funnel modeling once the option is enabled on a model.
 
    * To [make score data available to Customer Journey Analytics](build.md#customer-journey-analytics), select **[!UICONTROL Enable scores for Customer Journey Analytics]**.
 
